@@ -1,4 +1,4 @@
-# Weekly digest — 2026-11-24
+# Weekly digest — 2026-12-01
 
 **Confidence:** INSUFFICIENT
 
