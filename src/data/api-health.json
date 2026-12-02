@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T07:45:32.055Z",
+  "generatedAt": "2026-12-02T09:05:00.906Z",
   "odds": {
     "status": "healthy",
     "lastSuccessAt": "2026-09-02T18:37:02Z",
@@ -20,15 +20,15 @@
   },
   "espn": {
     "status": "healthy",
-    "lastSuccessAt": "2026-12-01T07:45:32.055Z",
+    "lastSuccessAt": "2026-12-02T09:05:00.906Z",
     "fallbackActive": false,
-    "reason": "CDN + site.web.api week boards. NFL 149 (149 final), NCAAF 765 (761 final). Overlayed 0 library scores.",
+    "reason": "CDN + site.web.api week boards. NFL 149 (149 final), NCAAF 706 (706 final). Overlayed 0 library scores.",
     "httpStatus": 200,
     "scoreboard": "healthy",
     "fpiSource": "cfbd-fallback",
     "nflEvents": 149,
-    "ncaafEvents": 765,
-    "ncaafFinals": 761,
+    "ncaafEvents": 706,
+    "ncaafFinals": 706,
     "nflFinals": 149,
     "overlayApplied": 0
   },
@@ -43,7 +43,7 @@
   },
   "actionnetwork": {
     "status": "degraded",
-    "lastSuccessAt": "2026-12-01T07:45:32.055Z",
+    "lastSuccessAt": "2026-12-02T09:05:00.906Z",
     "httpStatus": 200,
     "nflEvents": 0,
     "ncaafEvents": 0,
@@ -54,42 +54,42 @@
   },
   "covers": {
     "status": "healthy",
-    "lastSuccessAt": "2026-12-01T07:45:32.055Z",
+    "lastSuccessAt": "2026-12-02T09:05:00.906Z",
     "httpStatus": 200,
-    "rows": 25,
-    "reason": "Contest pick % on 25 matchups (not licensed handle)."
+    "rows": 27,
+    "reason": "Contest pick % on 27 matchups (not licensed handle)."
   },
   "sbr": {
     "status": "healthy",
-    "lastSuccessAt": "2026-12-01T07:45:32.055Z",
+    "lastSuccessAt": "2026-12-02T09:05:00.906Z",
     "httpStatus": 200,
     "rows": 33,
     "reason": "Consensus spread pick % on 735 matched library games."
   },
   "wagertalk": {
-    "status": "healthy",
-    "lastSuccessAt": "2026-12-01T07:45:32.055Z",
+    "status": "degraded",
+    "lastSuccessAt": "2026-12-02T09:05:00.906Z",
     "httpStatus": 200,
-    "rows": 1,
-    "nfl": 1,
+    "rows": 0,
+    "nfl": 0,
     "ncaaf": 0,
     "matchedMoney": 520,
-    "reason": "Live consensus sheet: 1 football rows with ticket/money %. Matched onto 520 library games. Weekday slates are thin; Thursday–Sunday fills the tape."
+    "reason": "WagerTalk sheet returned no football ticket/money rows (weekday gap). SportsBettingDime is the primary handle feed."
   },
   "scoresandodds": {
     "status": "healthy",
-    "lastSuccessAt": "2026-12-01T07:45:32.055Z",
+    "lastSuccessAt": "2026-12-02T09:05:00.906Z",
     "httpStatus": 200,
-    "rows": 20,
-    "nfl": 16,
-    "ncaaf": 4,
+    "rows": 23,
+    "nfl": 14,
+    "ncaaf": 9,
     "matched": 685,
     "money": 680,
-    "reason": "Consensus picks page: 20 spread cards with ticket + money % (NFL 16, NCAAF 4). Matched onto 685 library games, money on 680."
+    "reason": "Consensus picks page: 23 spread cards with ticket + money % (NFL 14, NCAAF 9). Matched onto 685 library games, money on 680."
   },
   "sportsbettingdime": {
     "status": "healthy",
-    "lastSuccessAt": "2026-12-01T07:45:32.055Z",
+    "lastSuccessAt": "2026-12-02T09:05:00.906Z",
     "httpStatus": 200,
     "rows": 49,
     "nfl": 29,
@@ -100,13 +100,13 @@
   },
   "wiseguyteam": {
     "status": "healthy",
-    "lastSuccessAt": "2026-12-01T07:45:32.055Z",
+    "lastSuccessAt": "2026-12-02T09:05:00.906Z",
     "httpStatus": 200,
-    "rows": 34,
-    "nfl": 14,
+    "rows": 49,
+    "nfl": 29,
     "ncaaf": 20,
     "matched": 731,
     "money": 731,
-    "reason": "WiseGuyTeam sharp-report: ticket % and money/handle % on 34 games (NFL 14, NCAAF 20). Matched onto 731 library games."
+    "reason": "WiseGuyTeam sharp-report: ticket % and money/handle % on 49 games (NFL 29, NCAAF 20). Matched onto 731 library games."
   }
 }
