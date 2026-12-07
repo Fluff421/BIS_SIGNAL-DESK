@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T23:24:59.721Z",
+  "generatedAt": "2026-12-07T17:08:12.577Z",
   "odds": {
     "status": "healthy",
     "lastSuccessAt": "2026-09-02T18:37:02Z",
@@ -20,16 +20,16 @@
   },
   "espn": {
     "status": "healthy",
-    "lastSuccessAt": "2026-12-06T23:24:59.721Z",
+    "lastSuccessAt": "2026-12-07T17:08:12.577Z",
     "fallbackActive": false,
-    "reason": "CDN + site.web.api week boards. NFL 150 (144 final), NCAAF 707 (707 final). Overlayed 0 library scores.",
+    "reason": "CDN + site.web.api week boards. NFL 149 (148 final), NCAAF 706 (706 final). Overlayed 0 library scores.",
     "httpStatus": 200,
     "scoreboard": "healthy",
     "fpiSource": "cfbd-fallback",
-    "nflEvents": 150,
-    "ncaafEvents": 707,
-    "ncaafFinals": 707,
-    "nflFinals": 144,
+    "nflEvents": 149,
+    "ncaafEvents": 706,
+    "ncaafFinals": 706,
+    "nflFinals": 148,
     "overlayApplied": 0
   },
   "grok": {
@@ -43,7 +43,7 @@
   },
   "actionnetwork": {
     "status": "degraded",
-    "lastSuccessAt": "2026-12-06T23:24:59.721Z",
+    "lastSuccessAt": "2026-12-07T17:08:12.577Z",
     "httpStatus": 200,
     "nflEvents": 0,
     "ncaafEvents": 0,
@@ -54,59 +54,59 @@
   },
   "covers": {
     "status": "healthy",
-    "lastSuccessAt": "2026-12-06T23:24:59.721Z",
+    "lastSuccessAt": "2026-12-07T17:08:12.577Z",
     "httpStatus": 200,
-    "rows": 18,
-    "reason": "Contest pick % on 18 matchups (not licensed handle)."
+    "rows": 17,
+    "reason": "Contest pick % on 17 matchups (not licensed handle)."
   },
   "sbr": {
     "status": "healthy",
-    "lastSuccessAt": "2026-12-06T23:24:59.721Z",
+    "lastSuccessAt": "2026-12-07T17:08:12.577Z",
     "httpStatus": 200,
     "rows": 59,
     "reason": "Consensus spread pick % on 735 matched library games."
   },
   "wagertalk": {
     "status": "healthy",
-    "lastSuccessAt": "2026-12-06T23:24:59.721Z",
+    "lastSuccessAt": "2026-12-07T17:08:12.577Z",
     "httpStatus": 200,
-    "rows": 12,
-    "nfl": 12,
+    "rows": 1,
+    "nfl": 1,
     "ncaaf": 0,
     "matchedMoney": 520,
-    "reason": "Live consensus sheet: 12 football rows with ticket/money %. Matched onto 520 library games. Weekday slates are thin; Thursday–Sunday fills the tape."
+    "reason": "Live consensus sheet: 1 football rows with ticket/money %. Matched onto 520 library games. Weekday slates are thin; Thursday–Sunday fills the tape."
   },
   "scoresandodds": {
     "status": "healthy",
-    "lastSuccessAt": "2026-12-06T23:24:59.721Z",
+    "lastSuccessAt": "2026-12-07T17:08:12.577Z",
     "httpStatus": 200,
-    "rows": 24,
+    "rows": 15,
     "nfl": 14,
-    "ncaaf": 10,
+    "ncaaf": 1,
     "matched": 685,
     "money": 680,
-    "reason": "Consensus picks page: 24 spread cards with ticket + money % (NFL 14, NCAAF 10). Matched onto 685 library games, money on 680."
+    "reason": "Consensus picks page: 15 spread cards with ticket + money % (NFL 14, NCAAF 1). Matched onto 685 library games, money on 680."
   },
   "sportsbettingdime": {
     "status": "healthy",
-    "lastSuccessAt": "2026-12-06T23:24:59.721Z",
+    "lastSuccessAt": "2026-12-07T17:08:12.577Z",
     "httpStatus": 200,
-    "rows": 70,
-    "nfl": 36,
-    "ncaaf": 34,
+    "rows": 73,
+    "nfl": 32,
+    "ncaaf": 41,
     "matched": 781,
     "money": 781,
-    "reason": "Live ticket % and money/handle % on 70 games (NFL 36, NCAAF 34). Matched onto 781 library games."
+    "reason": "Live ticket % and money/handle % on 73 games (NFL 32, NCAAF 41). Matched onto 781 library games."
   },
   "wiseguyteam": {
     "status": "healthy",
-    "lastSuccessAt": "2026-12-06T23:24:59.721Z",
+    "lastSuccessAt": "2026-12-07T17:08:12.577Z",
     "httpStatus": 200,
-    "rows": 31,
-    "nfl": 21,
-    "ncaaf": 10,
+    "rows": 57,
+    "nfl": 16,
+    "ncaaf": 41,
     "matched": 731,
     "money": 731,
-    "reason": "WiseGuyTeam sharp-report: ticket % and money/handle % on 31 games (NFL 21, NCAAF 10). Matched onto 731 library games."
+    "reason": "WiseGuyTeam sharp-report: ticket % and money/handle % on 57 games (NFL 16, NCAAF 41). Matched onto 731 library games."
   }
 }
