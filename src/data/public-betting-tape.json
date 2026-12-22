@@ -1,297 +1,7 @@
 {
-  "generatedAt": "2026-12-21T23:37:27.278Z",
+  "generatedAt": "2026-12-22T12:46:03.149Z",
   "source": "sportsbettingdime.com + wiseguyteam.com (ticket % + money/handle %) + scoresandodds.com + wagertalk.com/odds",
   "snapshots": [
-    {
-      "at": "2026-11-27T15:11:24.472Z",
-      "nfl": 27,
-      "ncaaf": 78,
-      "wiseguyteam": 104,
-      "scoresandodds": 39,
-      "wagertalk": 14,
-      "rows": [
-        {
-          "league": "NFL",
-          "away": "Denver Broncos",
-          "home": "Pittsburgh Steelers",
-          "betsAway": 83,
-          "moneyAway": 76
-        },
-        {
-          "league": "NFL",
-          "away": "New Orleans Saints",
-          "home": "Cincinnati Bengals",
-          "betsAway": 9,
-          "moneyAway": 8
-        },
-        {
-          "league": "NFL",
-          "away": "Baltimore Ravens",
-          "home": "Houston Texans",
-          "betsAway": 40,
-          "moneyAway": 39
-        },
-        {
-          "league": "NFL",
-          "away": "New York Giants",
-          "home": "Indianapolis Colts",
-          "betsAway": 81,
-          "moneyAway": 85
-        },
-        {
-          "league": "NFL",
-          "away": "New York Jets",
-          "home": "Miami Dolphins",
-          "betsAway": 50,
-          "moneyAway": 51
-        },
-        {
-          "league": "NFL",
-          "away": "Atlanta Falcons",
-          "home": "Minnesota Vikings",
-          "betsAway": 20,
-          "moneyAway": 19
-        },
-        {
-          "league": "NFL",
-          "away": "Tennessee Titans",
-          "home": "Jacksonville Jaguars",
-          "betsAway": 10,
-          "moneyAway": 11
-        },
-        {
-          "league": "NFL",
-          "away": "New England Patriots",
-          "home": "Los Angeles Chargers",
-          "betsAway": 60,
-          "moneyAway": 60
-        },
-        {
-          "league": "NFL",
-          "away": "Washington Commanders",
-          "home": "Arizona Cardinals",
-          "betsAway": 84,
-          "moneyAway": 84
-        },
-        {
-          "league": "NFL",
-          "away": "Seattle Seahawks",
-          "home": "San Francisco 49ers",
-          "betsAway": 30,
-          "moneyAway": 32
-        },
-        {
-          "league": "NFL",
-          "away": "Oakland Raiders",
-          "home": "Cleveland Browns",
-          "betsAway": 70,
-          "moneyAway": 70
-        },
-        {
-          "league": "NFL",
-          "away": "Carolina Panthers",
-          "home": "Tampa Bay Buccaneers",
-          "betsAway": 60,
-          "moneyAway": 57
-        },
-        {
-          "league": "NFL",
-          "away": "Kansas City Chiefs",
-          "home": "Los Angeles Rams",
-          "betsAway": 0,
-          "moneyAway": 0
-        },
-        {
-          "league": "NFL",
-          "away": "Detroit Lions",
-          "home": "Atlanta Falcons",
-          "betsAway": 0,
-          "moneyAway": 0
-        },
-        {
-          "league": "NFL",
-          "away": "Jacksonville Jaguars",
-          "home": "Chicago Bears",
-          "betsAway": 0,
-          "moneyAway": 0
-        },
-        {
-          "league": "NFL",
-          "away": "Cincinnati Bengals",
-          "home": "Cleveland Browns",
-          "betsAway": 0,
-          "moneyAway": 0
-        },
-        {
-          "league": "NFL",
-          "away": "Green Bay Packers",
-          "home": "New Orleans Saints",
-          "betsAway": 0,
-          "moneyAway": 0
-        },
-        {
-          "league": "NFL",
-          "away": "San Francisco 49ers",
-          "home": "New York Giants",
-          "betsAway": 0,
-          "moneyAway": 0
-        },
-        {
-          "league": "NFL",
-          "away": "Los Angeles Chargers",
-          "home": "Tampa Bay Buccaneers",
-          "betsAway": 0,
-          "moneyAway": 0
-        },
-        {
-          "league": "NFL",
-          "away": "Washington Commanders",
-          "home": "Tennessee Titans",
-          "betsAway": 0,
-          "moneyAway": 0
-        },
-        {
-          "league": "NFL",
-          "away": "Philadelphia Eagles",
-          "home": "Arizona Cardinals",
-          "betsAway": 0,
-          "moneyAway": 0
-        },
-        {
-          "league": "NFL",
-          "away": "Miami Dolphins",
-          "home": "Denver Broncos",
-          "betsAway": 0,
-          "moneyAway": 0
-        },
-        {
-          "league": "NFL",
-          "away": "Carolina Panthers",
-          "home": "Minnesota Vikings",
-          "betsAway": 0,
-          "moneyAway": 0
-        },
-        {
-          "league": "NFL",
-          "away": "Buffalo Bills",
-          "home": "New England Patriots",
-          "betsAway": 0,
-          "moneyAway": 0
-        },
-        {
-          "league": "NFL",
-          "away": "Houston Texans",
-          "home": "Pittsburgh Steelers",
-          "betsAway": 0,
-          "moneyAway": 0
-        },
-        {
-          "league": "NFL",
-          "away": "Dallas Cowboys",
-          "home": "Seattle Seahawks",
-          "betsAway": 0,
-          "moneyAway": 0
-        },
-        {
-          "league": "NFL",
-          "away": "Minnesota Vikings",
-          "home": "New England Patriots",
-          "betsAway": 0,
-          "moneyAway": 0
-        },
-        {
-          "league": "NCAAF",
-          "away": "Toledo Rockets",
-          "home": "Ohio Bobcats",
-          "betsAway": 52,
-          "moneyAway": 60
-        },
-        {
-          "league": "NCAAF",
-          "away": "Buffalo Bulls",
-          "home": "Akron Zips",
-          "betsAway": 66,
-          "moneyAway": 52
-        },
-        {
-          "league": "NCAAF",
-          "away": "Mississippi State Bulldogs",
-          "home": "Ole Miss Rebels",
-          "betsAway": 37,
-          "moneyAway": 28
-        },
-        {
-          "league": "NCAAF",
-          "away": "Tulsa Golden Hurricane",
-          "home": "UTSA Roadrunners",
-          "betsAway": 34,
-          "moneyAway": 23
-        },
-        {
-          "league": "NCAAF",
-          "away": "Nebraska Cornhuskers",
-          "home": "Iowa Hawkeyes",
-          "betsAway": 36,
-          "moneyAway": 29
-        },
-        {
-          "league": "NCAAF",
-          "away": "Appalachian State Mountaineers",
-          "home": "South Alabama Jaguars",
-          "betsAway": 60,
-          "moneyAway": 55
-        },
-        {
-          "league": "NCAAF",
-          "away": "Temple Owls",
-          "home": "Memphis Tigers",
-          "betsAway": 44,
-          "moneyAway": 28
-        },
-        {
-          "league": "NCAAF",
-          "away": "Florida Gators",
-          "home": "Florida State Seminoles",
-          "betsAway": 59,
-          "moneyAway": 75
-        },
-        {
-          "league": "NCAAF",
-          "away": "North Dakota State Bison",
-          "home": "San Jose State Spartans",
-          "betsAway": 57,
-          "moneyAway": 66
-        },
-        {
-          "league": "NCAAF",
-          "away": "Air Force Falcons",
-          "home": "New Mexico Lobos",
-          "betsAway": 44,
-          "moneyAway": 53
-        },
-        {
-          "league": "NCAAF",
-          "away": "Texas Longhorns",
-          "home": "Texas A&M Aggies",
-          "betsAway": 65,
-          "moneyAway": 69
-        },
-        {
-          "league": "NCAAF",
-          "away": "Minnesota Golden Gophers",
-          "home": "Wisconsin Badgers",
-          "betsAway": 44,
-          "moneyAway": 52
-        },
-        {
-          "league": "NCAAF",
-          "away": "West Virginia Mountaineers",
-          "home": "Utah Utes",
-          "betsAway": 65,
-          "moneyAway": 66
-        }
-      ]
-    },
     {
       "at": "2026-11-28T00:33:49.084Z",
       "nfl": 26,
@@ -14523,6 +14233,296 @@
           "home": "New Mexico Lobos",
           "betsAway": 44,
           "moneyAway": 57
+        }
+      ]
+    },
+    {
+      "at": "2026-12-22T12:46:03.149Z",
+      "nfl": 32,
+      "ncaaf": 34,
+      "wiseguyteam": 0,
+      "scoresandodds": 57,
+      "wagertalk": 3,
+      "rows": [
+        {
+          "league": "NFL",
+          "away": "Houston Texans",
+          "home": "Philadelphia Eagles",
+          "betsAway": 47,
+          "moneyAway": 47
+        },
+        {
+          "league": "NFL",
+          "away": "Green Bay Packers",
+          "home": "Chicago Bears",
+          "betsAway": 42,
+          "moneyAway": 43
+        },
+        {
+          "league": "NFL",
+          "away": "Buffalo Bills",
+          "home": "Denver Broncos",
+          "betsAway": 60,
+          "moneyAway": 54
+        },
+        {
+          "league": "NFL",
+          "away": "Los Angeles Rams",
+          "home": "Seattle Seahawks",
+          "betsAway": 49,
+          "moneyAway": 64
+        },
+        {
+          "league": "NFL",
+          "away": "Cincinnati Bengals",
+          "home": "Indianapolis Colts",
+          "betsAway": 73,
+          "moneyAway": 84
+        },
+        {
+          "league": "NFL",
+          "away": "Washington Commanders",
+          "home": "Minnesota Vikings",
+          "betsAway": 28,
+          "moneyAway": 16
+        },
+        {
+          "league": "NFL",
+          "away": "Cleveland Browns",
+          "home": "Baltimore Ravens",
+          "betsAway": 81,
+          "moneyAway": 88
+        },
+        {
+          "league": "NFL",
+          "away": "Los Angeles Chargers",
+          "home": "Miami Dolphins",
+          "betsAway": 58,
+          "moneyAway": 49
+        },
+        {
+          "league": "NFL",
+          "away": "Arizona Cardinals",
+          "home": "New Orleans Saints",
+          "betsAway": 41,
+          "moneyAway": 49
+        },
+        {
+          "league": "NFL",
+          "away": "New England Patriots",
+          "home": "New York Jets",
+          "betsAway": 76,
+          "moneyAway": 77
+        },
+        {
+          "league": "NFL",
+          "away": "Tampa Bay Buccaneers",
+          "home": "Atlanta Falcons",
+          "betsAway": 43,
+          "moneyAway": 30
+        },
+        {
+          "league": "NFL",
+          "away": "Carolina Panthers",
+          "home": "Pittsburgh Steelers",
+          "betsAway": 67,
+          "moneyAway": 68
+        },
+        {
+          "league": "NFL",
+          "away": "Tennessee Titans",
+          "home": "Oakland Raiders",
+          "betsAway": 50,
+          "moneyAway": 42
+        },
+        {
+          "league": "NFL",
+          "away": "San Francisco 49ers",
+          "home": "Kansas City Chiefs",
+          "betsAway": 67,
+          "moneyAway": 75
+        },
+        {
+          "league": "NFL",
+          "away": "Jacksonville Jaguars",
+          "home": "Dallas Cowboys",
+          "betsAway": 60,
+          "moneyAway": 45
+        },
+        {
+          "league": "NFL",
+          "away": "New York Giants",
+          "home": "Detroit Lions",
+          "betsAway": 28,
+          "moneyAway": 25
+        },
+        {
+          "league": "NFL",
+          "away": "Baltimore Ravens",
+          "home": "Cincinnati Bengals",
+          "betsAway": 0,
+          "moneyAway": 0
+        },
+        {
+          "league": "NFL",
+          "away": "Washington Commanders",
+          "home": "Jacksonville Jaguars",
+          "betsAway": 0,
+          "moneyAway": 0
+        },
+        {
+          "league": "NFL",
+          "away": "Kansas City Chiefs",
+          "home": "Los Angeles Chargers",
+          "betsAway": 0,
+          "moneyAway": 0
+        },
+        {
+          "league": "NFL",
+          "away": "Denver Broncos",
+          "home": "New England Patriots",
+          "betsAway": 0,
+          "moneyAway": 0
+        },
+        {
+          "league": "NFL",
+          "away": "Los Angeles Rams",
+          "home": "Tampa Bay Buccaneers",
+          "betsAway": 0,
+          "moneyAway": 0
+        },
+        {
+          "league": "NFL",
+          "away": "New Orleans Saints",
+          "home": "Atlanta Falcons",
+          "betsAway": 0,
+          "moneyAway": 0
+        },
+        {
+          "league": "NFL",
+          "away": "Seattle Seahawks",
+          "home": "Carolina Panthers",
+          "betsAway": 0,
+          "moneyAway": 0
+        },
+        {
+          "league": "NFL",
+          "away": "Indianapolis Colts",
+          "home": "Cleveland Browns",
+          "betsAway": 0,
+          "moneyAway": 0
+        },
+        {
+          "league": "NFL",
+          "away": "New York Giants",
+          "home": "Dallas Cowboys",
+          "betsAway": 0,
+          "moneyAway": 0
+        },
+        {
+          "league": "NFL",
+          "away": "Buffalo Bills",
+          "home": "Miami Dolphins",
+          "betsAway": 0,
+          "moneyAway": 0
+        },
+        {
+          "league": "NFL",
+          "away": "Minnesota Vikings",
+          "home": "New York Jets",
+          "betsAway": 0,
+          "moneyAway": 0
+        },
+        {
+          "league": "NFL",
+          "away": "Pittsburgh Steelers",
+          "home": "Tennessee Titans",
+          "betsAway": 0,
+          "moneyAway": 0
+        },
+        {
+          "league": "NFL",
+          "away": "Oakland Raiders",
+          "home": "Arizona Cardinals",
+          "betsAway": 0,
+          "moneyAway": 0
+        },
+        {
+          "league": "NFL",
+          "away": "Detroit Lions",
+          "home": "Chicago Bears",
+          "betsAway": 0,
+          "moneyAway": 0
+        },
+        {
+          "league": "NFL",
+          "away": "Philadelphia Eagles",
+          "home": "San Francisco 49ers",
+          "betsAway": 0,
+          "moneyAway": 0
+        },
+        {
+          "league": "NFL",
+          "away": "Houston Texans",
+          "home": "Green Bay Packers",
+          "betsAway": 0,
+          "moneyAway": 0
+        },
+        {
+          "league": "NCAAF",
+          "away": "Delaware Fightin' Blue Hens",
+          "home": "Miami (OH) RedHawks",
+          "betsAway": 36,
+          "moneyAway": 57
+        },
+        {
+          "league": "NCAAF",
+          "away": "Toledo Rockets",
+          "home": "Georgia Southern Eagles",
+          "betsAway": 64,
+          "moneyAway": 35
+        },
+        {
+          "league": "NCAAF",
+          "away": "Arizona State Sun Devils",
+          "home": "Washington Huskies",
+          "betsAway": 36,
+          "moneyAway": 30
+        },
+        {
+          "league": "NCAAF",
+          "away": "Louisiana Ragin' Cajuns",
+          "home": "Jacksonville State Gamecocks",
+          "betsAway": 47,
+          "moneyAway": 65
+        },
+        {
+          "league": "NCAAF",
+          "away": "UTSA Roadrunners",
+          "home": "Air Force Falcons",
+          "betsAway": 75,
+          "moneyAway": 39
+        },
+        {
+          "league": "NCAAF",
+          "away": "Stanford Cardinal",
+          "home": "Oregon State Beavers",
+          "betsAway": 38,
+          "moneyAway": 31
+        },
+        {
+          "league": "NCAAF",
+          "away": "Liberty Flames",
+          "home": "New Mexico Lobos",
+          "betsAway": 44,
+          "moneyAway": 55
+        },
+        {
+          "league": "NCAAF",
+          "away": "Wyoming Cowboys",
+          "home": "Tulane Green Wave",
+          "betsAway": 46,
+          "moneyAway": 67
         }
       ]
     }
