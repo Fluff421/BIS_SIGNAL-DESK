@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T12:33:26.676Z",
+  "generatedAt": "2026-12-24T22:00:59.086Z",
   "odds": {
     "status": "healthy",
     "lastSuccessAt": "2026-09-02T18:37:02Z",
@@ -20,7 +20,7 @@
   },
   "espn": {
     "status": "healthy",
-    "lastSuccessAt": "2026-12-24T12:33:26.676Z",
+    "lastSuccessAt": "2026-12-24T22:00:59.086Z",
     "fallbackActive": false,
     "reason": "CDN + site.web.api week boards. NFL 155 (139 final), NCAAF 616 (588 final). Overlayed 0 library scores.",
     "httpStatus": 200,
@@ -43,7 +43,7 @@
   },
   "actionnetwork": {
     "status": "degraded",
-    "lastSuccessAt": "2026-12-24T12:33:26.676Z",
+    "lastSuccessAt": "2026-12-24T22:00:59.086Z",
     "httpStatus": 200,
     "nflEvents": 0,
     "ncaafEvents": 0,
@@ -54,31 +54,31 @@
   },
   "covers": {
     "status": "degraded",
-    "lastSuccessAt": "2026-12-24T12:33:26.676Z",
+    "lastSuccessAt": "2026-12-24T22:00:59.086Z",
     "httpStatus": 0,
     "rows": 0,
     "reason": "Contest pick % on 0 matchups (not licensed handle)."
   },
   "sbr": {
     "status": "healthy",
-    "lastSuccessAt": "2026-12-24T12:33:26.676Z",
+    "lastSuccessAt": "2026-12-24T22:00:59.086Z",
     "httpStatus": 200,
-    "rows": 28,
+    "rows": 29,
     "reason": "Consensus spread pick % on 735 matched library games."
   },
   "wagertalk": {
     "status": "healthy",
-    "lastSuccessAt": "2026-12-24T12:33:26.676Z",
+    "lastSuccessAt": "2026-12-24T22:00:59.086Z",
     "httpStatus": 200,
-    "rows": 3,
+    "rows": 4,
     "nfl": 1,
-    "ncaaf": 2,
+    "ncaaf": 3,
     "matchedMoney": 520,
-    "reason": "Live consensus sheet: 3 football rows with ticket/money %. Matched onto 520 library games. Weekday slates are thin; Thursday–Sunday fills the tape."
+    "reason": "Live consensus sheet: 4 football rows with ticket/money %. Matched onto 520 library games. Weekday slates are thin; Thursday–Sunday fills the tape."
   },
   "scoresandodds": {
     "status": "healthy",
-    "lastSuccessAt": "2026-12-24T12:33:26.676Z",
+    "lastSuccessAt": "2026-12-24T22:00:59.086Z",
     "httpStatus": 200,
     "rows": 58,
     "nfl": 16,
@@ -89,7 +89,7 @@
   },
   "sportsbettingdime": {
     "status": "healthy",
-    "lastSuccessAt": "2026-12-24T12:33:26.676Z",
+    "lastSuccessAt": "2026-12-24T22:00:59.086Z",
     "httpStatus": 200,
     "rows": 59,
     "nfl": 32,
@@ -100,7 +100,7 @@
   },
   "wiseguyteam": {
     "status": "degraded",
-    "lastSuccessAt": "2026-12-24T12:33:26.676Z",
+    "lastSuccessAt": "2026-12-24T22:00:59.086Z",
     "httpStatus": 0,
     "rows": 0,
     "nfl": 0,
