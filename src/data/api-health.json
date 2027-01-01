@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T13:44:23.602Z",
+  "generatedAt": "2027-01-01T22:46:30.397Z",
   "odds": {
     "status": "healthy",
     "lastSuccessAt": "2026-09-02T18:37:02Z",
@@ -20,15 +20,15 @@
   },
   "espn": {
     "status": "healthy",
-    "lastSuccessAt": "2027-01-01T13:44:23.602Z",
+    "lastSuccessAt": "2027-01-01T22:46:30.397Z",
     "fallbackActive": false,
-    "reason": "CDN + site.web.api week boards. NFL 155 (140 final), NCAAF 616 (606 final). Overlayed 0 library scores.",
+    "reason": "CDN + site.web.api week boards. NFL 140 (140 final), NCAAF 616 (607 final). Overlayed 0 library scores.",
     "httpStatus": 200,
     "scoreboard": "healthy",
     "fpiSource": "cfbd-fallback",
-    "nflEvents": 155,
+    "nflEvents": 140,
     "ncaafEvents": 616,
-    "ncaafFinals": 606,
+    "ncaafFinals": 607,
     "nflFinals": 140,
     "overlayApplied": 0
   },
@@ -43,7 +43,7 @@
   },
   "actionnetwork": {
     "status": "degraded",
-    "lastSuccessAt": "2027-01-01T13:44:23.602Z",
+    "lastSuccessAt": "2027-01-01T22:46:30.397Z",
     "httpStatus": 200,
     "nflEvents": 0,
     "ncaafEvents": 0,
@@ -54,31 +54,31 @@
   },
   "covers": {
     "status": "degraded",
-    "lastSuccessAt": "2027-01-01T13:44:23.602Z",
+    "lastSuccessAt": "2027-01-01T22:46:30.397Z",
     "httpStatus": 0,
     "rows": 0,
     "reason": "Contest pick % on 0 matchups (not licensed handle)."
   },
   "sbr": {
     "status": "healthy",
-    "lastSuccessAt": "2027-01-01T13:44:23.602Z",
+    "lastSuccessAt": "2027-01-01T22:46:30.397Z",
     "httpStatus": 200,
-    "rows": 47,
+    "rows": 49,
     "reason": "Consensus spread pick % on 735 matched library games."
   },
   "wagertalk": {
     "status": "healthy",
-    "lastSuccessAt": "2027-01-01T13:44:23.602Z",
+    "lastSuccessAt": "2027-01-01T22:46:30.397Z",
     "httpStatus": 200,
-    "rows": 3,
+    "rows": 2,
     "nfl": 0,
-    "ncaaf": 3,
+    "ncaaf": 2,
     "matchedMoney": 520,
-    "reason": "Live consensus sheet: 3 football rows with ticket/money %. Matched onto 520 library games. Weekday slates are thin; Thursday–Sunday fills the tape."
+    "reason": "Live consensus sheet: 2 football rows with ticket/money %. Matched onto 520 library games. Weekday slates are thin; Thursday–Sunday fills the tape."
   },
   "scoresandodds": {
     "status": "healthy",
-    "lastSuccessAt": "2027-01-01T13:44:23.602Z",
+    "lastSuccessAt": "2027-01-01T22:46:30.397Z",
     "httpStatus": 200,
     "rows": 60,
     "nfl": 16,
@@ -89,7 +89,7 @@
   },
   "sportsbettingdime": {
     "status": "healthy",
-    "lastSuccessAt": "2027-01-01T13:44:23.602Z",
+    "lastSuccessAt": "2027-01-01T22:46:30.397Z",
     "httpStatus": 200,
     "rows": 39,
     "nfl": 31,
@@ -100,7 +100,7 @@
   },
   "wiseguyteam": {
     "status": "degraded",
-    "lastSuccessAt": "2027-01-01T13:44:23.602Z",
+    "lastSuccessAt": "2027-01-01T22:46:30.397Z",
     "httpStatus": 0,
     "rows": 0,
     "nfl": 0,
